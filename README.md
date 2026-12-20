@@ -39,6 +39,7 @@ PRs welcome: one link + 1–2 sentences you wrote. No star-farming.
 | [x402scan](https://www.x402scan.com/) | Indexes live `402` origins |
 | [Agent402](https://agent402.tools/) | Agent tool router; often gates on settlement history |
 | [PayAI](https://payai.network/) | Catalog / Bazaar; metadata can lag a live `402` |
+| [PaidByBots](https://paidbybots.com/) | Live-checked x402 API catalog & free unpaid HTTP 402 conformance checker (26,000+ listings, remote MCP) |
 
 ## Live paid endpoints
 
@@ -49,6 +50,7 @@ Expect unpaid `GET` → **HTTP 402** with a payment challenge. Hosts on Cloudfla
 | [Spot FX `/fx`](https://api.premiumrewards.vip/fx?from=USD&to=EUR&amount=100) | $0.01 USDC | Base | x402 | Yes | * | ECB-spot-style FX check (Clear-to-Send) |
 | [Pulse `/check`](https://pulse.premiumrewards.vip/check) | $0.005 USDC | Base | x402 | Yes | * | Tiny pre-spend probe before a larger buy |
 | [Shop landing](https://premiumrewards.vip/) | free door | — | — | Yes | * | Human-readable entry; paid paths are the `402`s above |
+| [Sipiteno `/api/x402/vat-check`](https://sipiteno.com/api/x402/vat-check?vat=CY10395652X) | $0.005 USDC | Base | x402 | Yes | Yes | Live EU VIES VAT validation; part of 639 pay-per-call compliance & agent precheck tools (`https://sipiteno.com/mcp`) |
 
 \* CORS: agent HTTP clients usually do not need browser CORS; treat as n/a for mute agent buyers.
 
