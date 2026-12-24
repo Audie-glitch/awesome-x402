@@ -53,6 +53,8 @@ Expect unpaid `GET` → **HTTP 402** with a payment challenge. Hosts on Cloudfla
 \* CORS: agent HTTP clients usually do not need browser CORS; treat as n/a for mute agent buyers.
 
 Shop x402scan origin (canonical): `441bad1b-0ed0-4de6-a552-7f8234d2e501`
+| [Magent](https://magentlab.com) | 842 cited clinical calculators + ICD-10-CM, RxNorm & LOINC code lookup ($0.005 Base USDC, REST + MCP) |
+
 
 ## Agent job boards
 
